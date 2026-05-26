@@ -2,6 +2,14 @@
 
 Programmable student allowance vault using Stellar Soroban.
 
+##CONTRACT ID:
+CBXV23HP7ZR7FOW4GLSDHC3WYV6EXKEPOF4DXMRHBDY3XZAOQZIQRUAY
+
+##CONTRACT LINK:
+https://stellar.expert/explorer/testnet/contract/CBXV23HP7ZR7FOW4GLSDHC3WYV6EXKEPOF4DXMRHBDY3XZAOQZIQRUAY?filter=history
+![PICTURE](stellar.png)
+
+
 ## Problem
 
 Parents want allowance money to be spent only on important student expenses.
